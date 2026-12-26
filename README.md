@@ -15,4 +15,4 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-The program writes the single line to `/output/entry.txt`.
+The program writes the single line (75 chars) to `/output/entry.txt`, after a self-check asserting it is one line within the 1–140 character gate.
